@@ -1,0 +1,14 @@
+# Filmatic sources config
+# One source per block. Supported types: archive, crawl
+
+name=DonyayeSerial
+type=archive
+archive=https://dls2.aparatchi-dlcenter.top/DonyayeSerial/donyaye_serial_all_archive.html
+
+name=Berlin
+type=crawl
+root=https://berlin.saymyname.website/Movies/
+
+name=Helsinki
+type=crawl
+root=https://helsinki.saymyname.website/?dir=Movies
